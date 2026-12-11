@@ -35,3 +35,4 @@ https://knowledgeaidem-netizen.github.io/glp1-media/media/<filename>.mp4
 
 Only final, publish-ready MP4s live here. Working files, captions and drafts
 stay in the private channel workspace.
+trigger rebuild
